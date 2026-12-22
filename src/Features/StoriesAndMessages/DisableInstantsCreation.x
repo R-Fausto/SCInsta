@@ -1,4 +1,4 @@
-#import "../../Utils.h"
+/* #import "../../Utils.h"
 
 #define QUICKSNAPENABLED(orig) return [SCIUtils getBoolPref:@"disable_instants_creation"] ? false : orig;
 
@@ -36,7 +36,7 @@
 // }
 // + (_Bool)areFiltersEnabled:(id)enabled {
 //     return true;
-// }
+// } */
 // + (_Bool)isBottomsheetCustomAudienceEnabled:(id)enabled {
 //     return true;
 // }
