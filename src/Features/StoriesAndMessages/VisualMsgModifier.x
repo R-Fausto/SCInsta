@@ -1,4 +1,4 @@
-#import "../../Utils.h"
+/* #import "../../Utils.h"
 
 %hook IGDirectVisualMessage
 - (NSInteger)viewMode {
@@ -18,4 +18,4 @@
     
     return mode;
 }
-%end
+%end */
