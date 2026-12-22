@@ -1,4 +1,4 @@
-/* #import "../../Utils.h"
+#import "../../Utils.h"
 
 #define QUICKSNAPENABLED(orig) return [SCIUtils getBoolPref:@"disable_instants_creation"] ? false : orig;
 
