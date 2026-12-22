@@ -1,4 +1,4 @@
-#import "../../Utils.h"
+/* #import "../../Utils.h"
 #import "../../InstagramHeaders.h"
 
 %hook IGStorySeenStateUploader
@@ -22,3 +22,4 @@
     return %orig;
 }
 %end
+*/
